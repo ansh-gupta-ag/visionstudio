@@ -1,0 +1,41 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="64" height="64" fill="#1e293b" rx="8"/>
+  
+  <!-- Building structure - simplified for favicon -->
+  <g fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="miter">
+    <!-- Main building -->
+    <path d="M 22 48 L 22 20 L 27 15 L 37 15 L 42 20 L 42 48 Z"/>
+    
+    <!-- Left wing -->
+    <path d="M 22 28 L 16 28 L 16 48 L 22 48"/>
+    
+    <!-- Right wing -->
+    <path d="M 42 28 L 48 28 L 48 48 L 42 48"/>
+    
+    <!-- Base line -->
+    <line x1="14" y1="50" x2="50" y2="50" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Windows -->
+  <g fill="#ffffff" opacity="0.6">
+    <rect x="26" y="22" width="3" height="2"/>
+    <rect x="30" y="22" width="3" height="2"/>
+    <rect x="35" y="22" width="3" height="2"/>
+    
+    <rect x="26" y="28" width="3" height="2"/>
+    <rect x="30" y="28" width="3" height="2"/>
+    <rect x="35" y="28" width="3" height="2"/>
+    
+    <rect x="26" y="34" width="3" height="2"/>
+    <rect x="30" y="34" width="3" height="2"/>
+    <rect x="35" y="34" width="3" height="2"/>
+    
+    <rect x="26" y="40" width="3" height="2"/>
+    <rect x="30" y="40" width="3" height="2"/>
+    <rect x="35" y="40" width="3" height="2"/>
+  </g>
+  
+  <!-- Accent line at top -->
+  <line x1="27" y1="15" x2="37" y2="15" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
